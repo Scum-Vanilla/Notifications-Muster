@@ -1,0 +1,41 @@
+{
+  "Notifications": [
+    {
+      "day": "Everyday",
+      "time": ["15:12", "11:14"],
+      "message": "There are currently #NumPlayers players online"
+    },
+    {
+      "day": "Tuesday",
+      "time": "11:17",
+      "duration": "5",
+      "color": "125-225-150",
+      "message": "Tuesday reminder with a greenish color"
+    },
+    {
+      "day": "Weekend",
+      "color": "255-180-190",
+      "message": "This weekend message is shown in pink"
+    },
+    {
+      "day": "Monday",
+      "time": "14:00-15:00",
+      "message": "Message every minute between 14:00 and 15:00 on a Monday"
+    },
+    {
+      "time": "10:00-24:00",
+      "wait": "2",
+      "duration": "10",
+      "message": "Reminder shown every 2 minutes between 10:00 and midnight"
+    },
+    {
+      "message": "Right now is #Date #Time"
+    },
+    {
+      "time": ["11:55-12:00"],
+      "message": "#RestartIn(12:00)"
+    },
+    {
+      "message": "#RestartAt(12:23)"
+    }
+  ]
